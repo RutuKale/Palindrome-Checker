@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <title>Palindrome Checker</title>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <meta name="description" content="" />
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+  </head>
+  <body>
+    <div class="flex flex-col justify-center items-center min-h-screen bg-linear-to-bl from-violet-500 to-fuchsia-500">
+      <div class="flex flex-col bg-white/30 hover:bg-white/50 items-center p-5 rounded-md shadow-md w-130">
+        <h1 class="font-bold text-3xl p-5">Palindrome Checker</h1>
+        <p class="p-2">Enter a word or phrase to check if it's a palindrome.</p>
+        <input type="text" id="phrase" class="bg-gray-200 rounded-sm p-1 m-2 w-80" />
+        <button id="btn" class="bg-green-500 text-white p-2 rounded-sm m-2 hover:bg-green-600">Check Palindrome</button>
+        <p id="result"></p>
+      </div>
+    </div>
+
+    <script src="index.js"></script>
+  </body>
+</html>
